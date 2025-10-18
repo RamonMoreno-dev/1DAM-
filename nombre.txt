@@ -1,7 +1,1 @@
-"Ramon" 
-<<<<<<< HEAD
-Calle Naranja 2F
-=======
-"Moreno galvez" 
-Moreno Galvez
->>>>>>> test
+Ramon Moreno Galvez 1DAM
